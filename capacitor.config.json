@@ -1,0 +1,8 @@
+{
+  "appId": "app.resona.music",
+  "appName": "Resona",
+  "webDir": "www",
+  "backgroundColor": "#0E0F14",
+  "android": { "allowMixedContent": false },
+  "server": { "androidScheme": "https" }
+}

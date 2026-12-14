@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0E0F14">
+<title>Resona</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="top"><img src="icon.svg" alt="" width="28" height="28"><h1>Resona</h1></header>
+
+<main id="view" tabindex="-1"></main>
+
+<div id="mini" class="mini" hidden>
+  <button class="mini-info" id="miniOpen" aria-label="Abrir reproductor">
+    <img id="miniArt" alt="" width="44" height="44">
+    <span class="txt"><b id="miniTitle"></b><small id="miniArtist"></small></span>
+  </button>
+  <button class="icon" id="miniPlay" aria-label="Reproducir o pausar"></button>
+  <div class="mini-bar"><i id="miniProg"></i></div>
+</div>
+
+<nav class="tabs" aria-label="Principal">
+  <button data-go="home" class="on"><span>⌂</span>Inicio</button>
+  <button data-go="search"><span>⌕</span>Buscar</button>
+  <button data-go="library"><span>▤</span>Biblioteca</button>
+  <button data-go="settings"><span>⚙</span>Ajustes</button>
+</nav>
+
+<section id="full" class="full" hidden aria-label="Reproduciendo">
+  <div class="full-head">
+    <button class="icon" id="fullClose" aria-label="Cerrar">⌄</button>
+    <b>Reproduciendo</b>
+    <button class="icon" id="fullQueue" aria-label="Ver cola">☰</button>
+  </div>
+  <img id="fullArt" class="art" alt="">
+  <div class="full-meta">
+    <div><h2 id="fullTitle"></h2><p id="fullArtist"></p></div>
+    <button class="icon" id="fullLike" aria-label="Favorita">♡</button>
+  </div>
+  <input type="range" id="seek" min="0" max="1000" value="0" aria-label="Progreso">
+  <div class="times"><span id="tCur">0:00</span><span id="tDur">0:00</span></div>
+  <div class="controls">
+    <button class="icon" id="btnShuffle" aria-label="Aleatorio">⤮</button>
+    <button class="icon" id="btnPrev" aria-label="Anterior">⏮</button>
+    <button class="big" id="btnPlay" aria-label="Reproducir o pausar"></button>
+    <button class="icon" id="btnNext" aria-label="Siguiente">⏭</button>
+    <button class="icon" id="btnRepeat" aria-label="Repetir">⟲</button>
+  </div>
+  <div id="queuePanel" class="queue" hidden></div>
+</section>
+
+<div id="sheet" class="sheet" hidden></div>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+<audio id="audio" preload="none"></audio>
+<script src="app.js"></script>
+</body>
+</html>
